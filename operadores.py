@@ -2,7 +2,6 @@ x = 10
 x = x + 1
 print(x)
 
-# incrementando o x
 x = 10
 x +=1
 print(x)
